@@ -1,0 +1,24 @@
+# Rutas locales de Android Studio / SDK (no se sube al repositorio)
+local.properties
+
+# Gradle
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Salidas de compilación empaquetadas para la entrega
+entrega/
+*.zip
