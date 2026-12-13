@@ -3,6 +3,8 @@
 Repositorio con los **primeros ejercicios de Kotlin + Jetpack Compose** de la asignatura
 *40983 — Programación de Aplicaciones Móviles Nativas* (Grado en Ingeniería Informática, ULPGC).
 
+🔗 <https://github.com/conor0mcgregor/pamn-codelabs-kotlin>
+
 Cada ejercicio es un módulo Android independiente dentro de un mismo proyecto Gradle, de forma
 que se compilan todos a la vez pero se pueden abrir y ejecutar por separado.
 
